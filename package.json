@@ -2,7 +2,7 @@
   "name": "node-grpc-prisma",
   "version": "1.0.0",
   "main": "index.js",
-  "author": "m sy <3203304+logicbaze@users.noreply.github.com>",
+  "author": "m sy",
   "license": "MIT",
   "devDependencies": {
     "@types/bcryptjs": "^2.4.2",
